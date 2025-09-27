@@ -1,3 +1,10 @@
+# Adobe
+# "C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe"
+# .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe" -RuleName "Acrobat"
+# .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\AcroCEF\AcroCEF.exe" -RuleName "Acrobat_2"
+# .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\acrocef_1\AcroCEF.exe" -RuleName "Acrobat_3"
+# .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\x86\Acrobat\Acrobat.exe" -RuleName "Acrobat_4"
+
 # Windows 11 阻止exe程序联网脚本
 # 需要以管理员权限运行此脚本
 
