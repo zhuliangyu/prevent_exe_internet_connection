@@ -1,3 +1,4 @@
+# cd "D:\Code\prevent_exe_internet_connection"
 # Adobe
 # "C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe"
 # .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe" -RuleName "Acrobat"
