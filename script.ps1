@@ -5,6 +5,15 @@
 # .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\acrocef_1\AcroCEF.exe" -RuleName "Acrobat_3"
 # .\script.ps1 -ExePath "C:\Program Files\Adobe\Acrobat DC\Acrobat\x86\Acrobat\Acrobat.exe" -RuleName "Acrobat_4"
 
+# Snagit
+# .\script.ps1 -ExePath "C:\Program Files\TechSmith\Snagit 2025\SnagitCapture.exe" -RuleName "SnagitCapture"
+# .\script.ps1 -ExePath "C:\Program Files\TechSmith\Snagit 2025\SnagitEditor.exe" -RuleName "SnagitEditor"
+# .\script.ps1 -ExePath "C:\Program Files\TechSmith\Snagit 2025\SnagPriv.exe" -RuleName "SnagPriv"
+# "C:\Program Files\TechSmith\Snagit 2025\SnagitCapture.exe"
+# "C:\Program Files\TechSmith\Snagit 2025\SnagitEditor.exe"
+# "C:\Program Files\TechSmith\Snagit 2025\SnagPriv.exe"
+    
+
 # Windows 11 阻止exe程序联网脚本
 # 需要以管理员权限运行此脚本
 
