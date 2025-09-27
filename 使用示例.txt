@@ -1,0 +1,45 @@
+Windows 11 阻止exe程序联网脚本使用示例
+==========================================
+
+前提条件：
+1. 必须以管理员权限运行PowerShell
+2. 右键点击PowerShell图标，选择"以管理员身份运行"
+
+常用命令示例：
+
+1. 阻止微信联网：
+   .\script.ps1 -ExePath "C:\Program Files\Tencent\WeChat\WeChat.exe" -RuleName "WeChat"
+
+2. 阻止QQ联网：
+   .\script.ps1 -ExePath "C:\Program Files (x86)\Tencent\QQ\Bin\QQ.exe" -RuleName "QQ"
+
+3. 阻止Chrome浏览器联网：
+   .\script.ps1 -ExePath "C:\Program Files\Google\Chrome\Application\chrome.exe" -RuleName "Chrome"
+
+4. 阻止某个游戏联网：
+   .\script.ps1 -ExePath "D:\Games\SomeGame\game.exe" -RuleName "SomeGame"
+
+5. 查看所有被阻止的程序：
+   .\script.ps1 -List
+
+6. 恢复微信联网：
+   .\script.ps1 -RuleName "WeChat" -Action Allow
+
+7. 移除QQ的阻止规则：
+   .\script.ps1 -Remove -RuleName "QQ"
+
+8. 显示帮助信息：
+   .\script.ps1
+
+注意事项：
+- exe路径必须是完整路径，可以通过任务管理器查看程序的完整路径
+- 规则名称可以自定义，但要记住，用于后续管理
+- 脚本会同时创建入站和出站规则，彻底阻止程序联网
+- 可以随时恢复程序的网络连接
+
+如何找到程序的完整路径：
+1. 打开任务管理器（Ctrl+Shift+Esc）
+2. 切换到"详细信息"选项卡
+3. 找到目标程序的进程
+4. 右键点击进程，选择"打开文件位置"
+5. 复制完整路径
